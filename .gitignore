@@ -1,0 +1,9 @@
+out/
+stories/*/render.py
+stories/*/stills/
+stories/*/*.wav
+stories/*/*.mp4
+stories/*/*.log
+stories/*/list.txt
+stories/*/timing_*.json
+__pycache__/
