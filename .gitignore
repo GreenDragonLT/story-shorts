@@ -7,3 +7,4 @@ stories/*/*.log
 stories/*/list.txt
 stories/*/timing_*.json
 __pycache__/
+qa/
