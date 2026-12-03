@@ -8,11 +8,19 @@
 | 2026-12-02 | walkie-scorchie | The Skyscraper That Melted a Car (London, 2013) | scheduled 2026-12-02 09:00 PT |
 | 2026-12-02 | gimli-glider | The Jet That Ran Out of Fuel at 41,000 Feet (Air Canada 143, 1983) | scheduled 2026-12-02 13:00 PT |
 | 2026-12-02 | vasa-warship | The Warship That Sank in 20 Minutes (Stockholm, 1628) | scheduled 2026-12-02 18:00 PT |
+| 2026-12-03 | lake-peigneur | The Lake That Went Down the Drain (Louisiana, 1980) | scheduled 2026-12-03 09:00 PT |
+| 2026-12-03 | big-ben-crack | Why Big Ben Has Been Cracked Since 1859 | scheduled 2026-12-03 13:00 PT |
+| 2026-12-03 | leaning-pisa | The Tower That Started Falling Before It Was Finished | scheduled 2026-12-03 18:00 PT |
 
 ## Facts used (2026-12-02)
 - walkie-scorchie: 20 Fenchurch St ("Walkie Talkie"), concave south facade focused low summer sun onto Eastcheap, late Aug-Sep 2013; melted wing mirror/badge of a Jaguar, singed a shop doormat, reporter fried an egg; temporary screen, then permanent sun fins (2014); architect's Vdara hotel in Las Vegas had the same "death ray" at its pool in 2010.
 - gimli-glider: 23 Jul 1983, Air Canada 143, new Boeing 767; fuel gauges out, fuel computed by hand with the pounds factor instead of kilos (needed ~22,300 kg, got under half); both engines quit at 41,000 ft; captain was a glider pilot; landed at former RCAF Gimli, then a drag strip with a family event; nose gear collapsed, no serious injuries; flew until 2008; skin later sold as luggage tags.
 - vasa-warship: 10 Aug 1628, Stockholm; 64 bronze guns on two gun decks, too little ballast; pre-launch stability test (30 men running) stopped after 3 runs; heeled in a light gust, water entered open gun ports, sank after ~1,300 m / ~20 min; ~30 died; raised 1961 after 333 years; now the Vasa Museum.
+
+## Facts used (2026-12-03)
+- lake-peigneur: 20 Nov 1980, Lake Peigneur, Louisiana (shallow freshwater lake, ~3 m deep, Jefferson Island gardens); Texaco-contracted drilling rig punched into the Diamond Crystal salt mine below (location miscalculated); water dissolved the salt, whirlpool swallowed the rig, 11 barges, a tugboat and part of the island; all 55 miners escaped, no human deaths; lake drained in ~3 hours; Delcambre Canal reversed, ~50 m (164 ft) waterfall; refilled in ~2 days with salt water; 9 barges later popped back up.
+- big-ben-crack: first great bell cracked in testing 1857, recast at Whitechapel; ~13.7 t bell rang from July 1859; cracked Sept 1859, hammer ~762 kg, far heavier than advised; hours struck on a quarter bell for ~3 years; designer and foundry blamed each other (libel case); 1863 fix: bell turned a quarter turn, lighter hammer, small square cut at the crack; crack still there, gives the off-key bong.
+- leaning-pisa: begun 1173; began sinking around the third floor (soft clay, sand, river mud; ~3 m foundation); wars paused building ~a century, letting the soil compact; later floors made taller on the low side (banana curve); ~5.5 degrees by 1990, closed 1990-2001; soil extracted under the high side, straightened ~45 cm, reopened 2001 still leaning.
 
 ## Also avoid (too close to the reference examples)
 Broughton bridge soldiers (1831), Kentucky meat shower, 1904 Olympic marathon, Chicago River reversal,
@@ -25,3 +33,6 @@ London Beer Flood (too close to the molasses flood).
 - walkie-scorchie: nationalgeographic.com, npr.org, cityam.com, globalnews.ca, popsci.com
 - gimli-glider: cbc.ca, aopa.org, rcinet.ca, Wikipedia "Gimli Glider"
 - vasa-warship: vasamuseet.se, britannica.com, discovermagazine.com, Wikipedia "Vasa (ship)"
+- lake-peigneur: Wikipedia "Lake Peigneur", 64parishes.org, iflscience.com, gizmodo.com, amusingplanet.com
+- big-ben-crack: parliament.uk (living heritage), scienceblog.com, history.com, gracesguide.co.uk
+- leaning-pisa: history.com, mentalfloss.com, scientificamerican.com, pbs.org (NOVA), Wikipedia "Leaning Tower of Pisa"
