@@ -48,10 +48,12 @@ Copy the structure of `stories/exploding-whale/` (the newest and cleanest exampl
 ## 4. Schedule in Metricool (createScheduledPost, blogId 8502844)
 - `providers: [{"network":"youtube"}]`, `media: [<raw link>]`, `publicationDate: {dateTime, timezone:"America/Los_Angeles"}`
 - `youtubeData: {"title": "<hooky title, under 70 chars> #shorts", "type":"short", "privacy":"public", "tags":[...],
-  "category":"EDUCATION", "madeForKids": false, "isAiGeneratedContent": false}`
+  "category":"EDUCATION", "madeForKids": <see below>, "isAiGeneratedContent": false}`
+- Audience: the 9:00 and 13:00 videos are `madeForKids: true`; the 18:00 video is `madeForKids: false`.
+  If slots shift, the first two scheduled are true and the third is false. Keep every story kid-friendly.
 - `text`: 1-2 sentence description + `#shorts #history #truestory` + one topical tag.
 - If a time slot today has already passed, use the next free slot.
 
 ## 5. Wrap up
 - Add the 3 stories to `STORIES.md` (date, slug, title, one-line fact list, sources) and push `main`.
-- Report: the 3 titles, scheduled times, Metricool planner links, anything that failed.
+- Report: the 3 titles, scheduled times, made-for-kids yes/no, Metricool planner links, anything that failed.
