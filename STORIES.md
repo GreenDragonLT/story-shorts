@@ -11,6 +11,9 @@
 | 2026-12-03 | lake-peigneur | The Lake That Went Down the Drain (Louisiana, 1980) | scheduled 2026-12-03 09:00 PT |
 | 2026-12-03 | big-ben-crack | Why Big Ben Has Been Cracked Since 1859 | scheduled 2026-12-03 13:00 PT |
 | 2026-12-03 | leaning-pisa | The Tower That Started Falling Before It Was Finished | scheduled 2026-12-03 18:00 PT |
+| 2026-12-04 | tacoma-narrows | The Bridge That Shook Itself Apart (Tacoma Narrows, 1940) | scheduled 2026-12-04 09:00 PT |
+| 2026-12-04 | parliament-fire | How Britain Burned Down Its Own Parliament (London, 1834) | scheduled 2026-12-04 13:00 PT |
+| 2026-12-04 | sinking-angel | The Monument That Grows Out of the Ground (Mexico City) | scheduled 2026-12-04 18:00 PT |
 
 ## Facts used (2026-12-02)
 - walkie-scorchie: 20 Fenchurch St ("Walkie Talkie"), concave south facade focused low summer sun onto Eastcheap, late Aug-Sep 2013; melted wing mirror/badge of a Jaguar, singed a shop doormat, reporter fried an egg; temporary screen, then permanent sun fins (2014); architect's Vdara hotel in Las Vegas had the same "death ray" at its pool in 2010.
@@ -21,6 +24,11 @@
 - lake-peigneur: 20 Nov 1980, Lake Peigneur, Louisiana (shallow freshwater lake, ~3 m deep, Jefferson Island gardens); Texaco-contracted drilling rig punched into the Diamond Crystal salt mine below (location miscalculated); water dissolved the salt, whirlpool swallowed the rig, 11 barges, a tugboat and part of the island; all 55 miners escaped, no human deaths; lake drained in ~3 hours; Delcambre Canal reversed, ~50 m (164 ft) waterfall; refilled in ~2 days with salt water; 9 barges later popped back up.
 - big-ben-crack: first great bell cracked in testing 1857, recast at Whitechapel; ~13.7 t bell rang from July 1859; cracked Sept 1859, hammer ~762 kg, far heavier than advised; hours struck on a quarter bell for ~3 years; designer and foundry blamed each other (libel case); 1863 fix: bell turned a quarter turn, lighter hammer, small square cut at the crack; crack still there, gives the off-key bong.
 - leaning-pisa: begun 1173; began sinking around the third floor (soft clay, sand, river mud; ~3 m foundation); wars paused building ~a century, letting the soil compact; later floors made taller on the low side (banana curve); ~5.5 degrees by 1990, closed 1990-2001; soil extracted under the high side, straightened ~45 cm, reopened 2001 still leaning.
+
+## Facts used (2026-12-04)
+- tacoma-narrows: opened 1 Jul 1940; nicknamed Galloping Gertie for its bounce; thin narrow deck with solid plate-girder sides; Prof. Farquharson (UW) wind-tunnel model showed twisting, said it would be "the end of the bridge"; 7 Nov 1940, wind ~40 mph, twisting from ~10:03, deck edges up to 28 ft apart; news editor Leonard Coatsworth escaped his car, daughter's dog Tubby left inside (only death); 600 ft centre section fell ~11:02; Farquharson filmed it; replacement opened 1950 with open truss deck; wreck is a dive site.
+- parliament-fire: 16 Oct 1834; Exchequer tally sticks (notched, split willow sticks) obsolete after switch to paper; two cartloads; Clerk of Works Richard Weobley ordered them burned instead of given away as firewood; burned in two coal furnaces under the House of Lords from dawn to after 4 pm; visitors felt heat through their boots; fire after 5 pm, flashover ~6:30 pm; thousands watched (Turner painted it); no deaths; Westminster Hall saved; Barry & Pugin rebuilt it, clock tower (Big Ben) completed 1858.
+- sinking-angel: Angel of Independence inaugurated 16 Sep 1910; city built on drained lake bed (Tenochtitlan island); groundwater pumping makes the ground sink, up to ~2 cm/month in places, 12+ m over a century; column originally had 9 steps, 14 more added as ground sank; 28 Jul 1957 earthquake knocked the angel statue down, restored 1958; Metropolitan Cathedral tilts; NASA NISAR satellite measures the sinking.
 
 ## Also avoid (too close to the reference examples)
 Broughton bridge soldiers (1831), Kentucky meat shower, 1904 Olympic marathon, Chicago River reversal,
@@ -36,3 +44,6 @@ London Beer Flood (too close to the molasses flood).
 - lake-peigneur: Wikipedia "Lake Peigneur", 64parishes.org, iflscience.com, gizmodo.com, amusingplanet.com
 - big-ben-crack: parliament.uk (living heritage), scienceblog.com, history.com, gracesguide.co.uk
 - leaning-pisa: history.com, mentalfloss.com, scientificamerican.com, pbs.org (NOVA), Wikipedia "Leaning Tower of Pisa"
+- tacoma-narrows: wsdot.wa.gov (TNBhistory: collapse, Tubby trivia, weird facts), historylink.org, livescience.com
+- parliament-fire: Wikipedia "Burning of Parliament", amusingplanet.com, parliament.uk (living heritage)
+- sinking-angel: Wikipedia "Angel of Independence" (via wikiwand), opb.org (AP, May 2026, NASA NISAR data)
