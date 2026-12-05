@@ -32,7 +32,22 @@ Copy the structure of `stories/exploding-whale/` (the newest and cleanest exampl
 - Check: `bash engine/build.sh <slug> stills` → look at `stories/<slug>/stills/sheet*.jpg` once; fix framing,
   crossed limbs, hidden props, things off-screen. One round, two at most.
 - Render: `bash engine/build.sh <slug> render` → `out/<slug>.mp4` (1440x2560, -14 LUFS).
-  Grab 7 frames and look at them once.
+- **Slow review of every render (required, do it yourself, never skip or delegate the judgement):**
+  `bash engine/review.sh <slug>` → `qa/<slug>/sheet_*.jpg` (every 0.5 s, timestamped, ~9 sheets per video).
+  Read **every** sheet and write down each flaw with its timestamp. Check each shot against this list:
+  1. Characters: nobody overlapping or merged with another person, nobody standing on water or in the air,
+     limbs not crossed or reading as something else (arms that look like legs), faces not covered by props.
+  2. Framing: no character, hero element or key prop (the "winner", the angel, the car) cut off by the frame
+     edge at the start or end of a shot; zoom-ins must not crop the subject.
+  3. Backgrounds: no sky or blank gaps between layers (parallax drift exposing sky under hills, ground strips
+     that end mid-frame), no props or buildings popping in at the edges.
+  4. Hero element reads correctly the whole time (e.g. a twisting deck must not turn into a grey blob),
+     objects stay attached (car on its deck, water hitting the right target), falling things land on screen.
+  5. Motion: smooth across consecutive frames, no jumps, no frozen shots, smoke/flames not flat polka dots.
+  Fix every flaw in `shots.py`, re-render, re-run `review.sh` and read the sheets again.
+  Repeat until a full pass finds nothing (max 3 render rounds). If a video still has a clear error after
+  3 rounds, do not publish it: skip it and report what's wrong.
+  In the final report list, per video, what the review caught and fixed.
 
 ## 3. Publish the files
 - Commit the new `stories/<slug>/` source files to `main` and push.
