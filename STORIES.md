@@ -14,6 +14,9 @@
 | 2026-12-04 | tacoma-narrows | The Bridge That Shook Itself Apart (Tacoma Narrows, 1940) | scheduled 2026-12-04 09:00 PT |
 | 2026-12-04 | parliament-fire | How Britain Burned Down Its Own Parliament (London, 1834) | scheduled 2026-12-04 13:00 PT |
 | 2026-12-04 | sinking-angel | The Monument That Grows Out of the Ground (Mexico City) | scheduled 2026-12-04 18:00 PT |
+| 2026-12-05 | raising-chicago | Chicago Lifted a Hotel With the Guests Inside (Chicago, 1850s-60s) | scheduled 2026-12-05 09:00 PT |
+| 2026-12-05 | hubble-glasses | The Space Telescope That Needed Glasses (Hubble, 1990) | scheduled 2026-12-05 13:00 PT |
+| 2026-12-05 | plywood-palace | The Skyscraper That Rained Windows (Boston, 1973) | scheduled 2026-12-05 18:00 PT |
 
 ## Facts used (2026-12-02)
 - walkie-scorchie: 20 Fenchurch St ("Walkie Talkie"), concave south facade focused low summer sun onto Eastcheap, late Aug-Sep 2013; melted wing mirror/badge of a Jaguar, singed a shop doormat, reporter fried an egg; temporary screen, then permanent sun fins (2014); architect's Vdara hotel in Las Vegas had the same "death ray" at its pool in 2010.
@@ -29,6 +32,11 @@
 - tacoma-narrows: opened 1 Jul 1940; nicknamed Galloping Gertie for its bounce; thin narrow deck with solid plate-girder sides; Prof. Farquharson (UW) wind-tunnel model showed twisting, said it would be "the end of the bridge"; 7 Nov 1940, wind ~40 mph, twisting from ~10:03, deck edges up to 28 ft apart; news editor Leonard Coatsworth escaped his car, daughter's dog Tubby left inside (only death); 600 ft centre section fell ~11:02; Farquharson filmed it; replacement opened 1950 with open truss deck; wreck is a dive site.
 - parliament-fire: 16 Oct 1834; Exchequer tally sticks (notched, split willow sticks) obsolete after switch to paper; two cartloads; Clerk of Works Richard Weobley ordered them burned instead of given away as firewood; burned in two coal furnaces under the House of Lords from dawn to after 4 pm; visitors felt heat through their boots; fire after 5 pm, flashover ~6:30 pm; thousands watched (Turner painted it); no deaths; Westminster Hall saved; Barry & Pugin rebuilt it, clock tower (Big Ben) completed 1858.
 - sinking-angel: Angel of Independence inaugurated 16 Sep 1910; city built on drained lake bed (Tenochtitlan island); groundwater pumping makes the ground sink, up to ~2 cm/month in places, 12+ m over a century; column originally had 9 steps, 14 more added as ground sank; 28 Jul 1957 earthquake knocked the angel statue down, restored 1958; Metropolitan Cathedral tilts; NASA NISAR satellite measures the sinking.
+
+## Facts used (2026-12-05)
+- raising-chicago: city on swampy ground barely above Lake Michigan; poor drainage, epidemics, 1854 cholera killed ~6% of the population; 1856 Ellis Chesbrough sewer plan adopted: drains laid at street level, buried under several feet of fill, buildings raised on jackscrews (1850s-60s); 1860 Lake Street block (320 ft, 4-5 storeys) raised 4 ft 8 in in five days by 600 men with 6,000 jackscrews, shops stayed open; 1861 Tremont House (6 storeys) raised ~6 ft by Ely, Smith & Pullman with ~500 men and 1,000 jackscrews while guests stayed, a guest noticed the front steps getting steeper; wooden houses moved on rollers, a visitor's horse-car stopped twice to let houses cross; George Pullman later famous for railroad sleeping cars.
+- hubble-glasses: launched 24 Apr 1990; 2.4 m (~7.9 ft) primary mirror; flaw announced June 1990; mirror too flat near the edge, error ~10x the tolerance (spherical aberration); cause: lens spacing in the null corrector test device off by 1.3 mm; mirror polished ~9 years before launch; fix in Servicing Mission 1, Dec 1993 (five spacewalks): COSTAR "eyeglasses" (fridge-sized) and WFPC2 with built-in correction; later instruments carry their own correction; COSTAR removed May 2009 and now at the Smithsonian National Air and Space Museum.
+- plywood-palace: John Hancock Tower, Boston, 60 storeys, tallest in New England; double-glazed mirror-glass panes 4 x 11 ft, ~500 lb, fell to the sidewalk in 1973; bond between glass and reflective coating too stiff, passed wind/thermal stress to the outer pane; streets closed when wind topped 45 mph; plywood in the holes ("Plywood Palace"); all ~10,300+ panes replaced; sway made upper floors seasick, tuned mass damper with two 300-ton weights on the 58th floor (plus 1,500 tons of steel bracing); opened 1976 instead of 1971, cost $75M -> $175M; Building #19 sold old panes for $100 each ("if it does fall out, we promise to sell you the replacement plywood very cheap"); no injuries reported.
 
 ## Also avoid (too close to the reference examples)
 Broughton bridge soldiers (1831), Kentucky meat shower, 1904 Olympic marathon, Chicago River reversal,
@@ -47,3 +55,6 @@ London Beer Flood (too close to the molasses flood).
 - tacoma-narrows: wsdot.wa.gov (TNBhistory: collapse, Tubby trivia, weird facts), historylink.org, livescience.com
 - parliament-fire: Wikipedia "Burning of Parliament", amusingplanet.com, parliament.uk (living heritage)
 - sinking-angel: Wikipedia "Angel of Independence" (via wikiwand), opb.org (AP, May 2026, NASA NISAR data)
+- raising-chicago: Wikipedia "Raising of Chicago"
+- hubble-glasses: science.nasa.gov (Hubble's mirror flaw), esahubble.org (aberration problem)
+- plywood-palace: Wikipedia "John Hancock Tower", boston.com (2015, "When they built the Hancock Tower")
