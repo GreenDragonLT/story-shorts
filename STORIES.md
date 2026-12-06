@@ -17,6 +17,9 @@
 | 2026-12-05 | raising-chicago | Chicago Lifted a Hotel With the Guests Inside (Chicago, 1850s-60s) | scheduled 2026-12-05 09:00 PT |
 | 2026-12-05 | hubble-glasses | The Space Telescope That Needed Glasses (Hubble, 1990) | scheduled 2026-12-05 13:00 PT |
 | 2026-12-05 | plywood-palace | The Skyscraper That Rained Windows (Boston, 1973) | scheduled 2026-12-05 18:00 PT |
+| 2026-12-06 | crash-at-crush | The Railroad That Crashed Two Trains On Purpose (Texas, 1896) | scheduled 2026-12-06 09:00 PT |
+| 2026-12-06 | dagen-h | The Morning Sweden Switched Sides of the Road (1967) | scheduled 2026-12-06 13:00 PT |
+| 2026-12-06 | wobbly-bridge | The Bridge That Wobbled Because People Walked On It (London, 2000) | NOT posted: 2 framing flaws left after 3 render rounds (news seller cut at right edge ~42-45.5 s; engineer overlapping walkers ~62-67 s). Source in stories/wobbly-bridge; fix and post by hand if wanted |
 
 ## Facts used (2026-12-02)
 - walkie-scorchie: 20 Fenchurch St ("Walkie Talkie"), concave south facade focused low summer sun onto Eastcheap, late Aug-Sep 2013; melted wing mirror/badge of a Jaguar, singed a shop doormat, reporter fried an egg; temporary screen, then permanent sun fins (2014); architect's Vdara hotel in Las Vegas had the same "death ray" at its pool in 2010.
@@ -38,6 +41,11 @@
 - hubble-glasses: launched 24 Apr 1990; 2.4 m (~7.9 ft) primary mirror; flaw announced June 1990; mirror too flat near the edge, error ~10x the tolerance (spherical aberration); cause: lens spacing in the null corrector test device off by 1.3 mm; mirror polished ~9 years before launch; fix in Servicing Mission 1, Dec 1993 (five spacewalks): COSTAR "eyeglasses" (fridge-sized) and WFPC2 with built-in correction; later instruments carry their own correction; COSTAR removed May 2009 and now at the Smithsonian National Air and Space Museum.
 - plywood-palace: John Hancock Tower, Boston, 60 storeys, tallest in New England; double-glazed mirror-glass panes 4 x 11 ft, ~500 lb, fell to the sidewalk in 1973; bond between glass and reflective coating too stiff, passed wind/thermal stress to the outer pane; streets closed when wind topped 45 mph; plywood in the holes ("Plywood Palace"); all ~10,300+ panes replaced; sway made upper floors seasick, tuned mass damper with two 300-ton weights on the 58th floor (plus 1,500 tons of steel bracing); opened 1976 instead of 1971, cost $75M -> $175M; Building #19 sold old panes for $100 each ("if it does fall out, we promise to sell you the replacement plywood very cheap"); no injuries reported.
 
+## Facts used (2026-12-06)
+- crash-at-crush: 15 Sep 1896, near Crush, McLennan County, ~15 mi north of Waco; Missouri-Kansas-Texas (Katy) passenger agent William George Crush; temporary town built for the event; two old 35-ton engines No. 999 (green, red trim) and No. 1001 (red, green trim) pulling boxcars; most mechanics said the boilers were unlikely to explode; ~40,000 came (briefly Texas's second-largest city); crews tied throttles open and jumped; ~45 mph each; both boilers exploded at once, debris flew hundreds of feet; crowd kept ~200 yards back; 2 killed, many injured; photographer (Jarvis "Joe" Deane) lost an eye to a bolt, got $10,000 and a lifetime pass; Katy settled with cash and passes; Crush fired that day, rehired the next.
+- dagen-h: 3 Sep 1967, Sweden switched from left- to right-hand traffic; neighbours drove on the right, >90% of Swedish cars were left-hand drive (overtaking head-ons); 1955 referendum 83% against, Riksdag decided 1963 anyway; four years of preparation, logo on milk cartons and underwear; ~350,000 signs changed, covered until the last night; traffic stopped at 04:50, changed sides, restarted 05:00; few minor accidents that day; >1,000 new buses with right-side doors, ~8,000 retrofitted; accidents and insurance claims dropped, then returned to normal by ~1969; Iceland switched 26 May 1968; song "Hall dig till hoger, Svensson" by The Telstars charted.
+- wobbly-bridge (not posted): London Millennium Bridge opened 10 Jun 2000, ~90,000 crossed on day one; lateral sway up to ~70 mm from synchronous lateral excitation (walkers falling into step with the sway); closed 12 Jun 2000; 37 viscous dampers (+ tuned mass dampers) fitted for ~5 million pounds; reopened 22 Feb 2002; nickname "Wobbly Bridge".
+
 ## Also avoid (too close to the reference examples)
 Broughton bridge soldiers (1831), Kentucky meat shower, 1904 Olympic marathon, Chicago River reversal,
 London Beer Flood (too close to the molasses flood).
@@ -58,3 +66,6 @@ London Beer Flood (too close to the molasses flood).
 - raising-chicago: Wikipedia "Raising of Chicago"
 - hubble-glasses: science.nasa.gov (Hubble's mirror flaw), esahubble.org (aberration problem)
 - plywood-palace: Wikipedia "John Hancock Tower", boston.com (2015, "When they built the Hancock Tower")
+- crash-at-crush: Wikipedia "Crash at Crush", smithsonianmag.com ("Train company crashed two trains..."), mentalfloss.com
+- dagen-h: Wikipedia "Dagen H", amusingplanet.com (2019, "Dagen H"), popsci.com
+- wobbly-bridge: Wikipedia "Millennium Bridge, London", ingenia.org.uk ("Stabilising the London Millennium Bridge")
