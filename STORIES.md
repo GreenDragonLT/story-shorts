@@ -20,6 +20,9 @@
 | 2026-12-06 | crash-at-crush | The Railroad That Crashed Two Trains On Purpose (Texas, 1896) | scheduled 2026-12-06 09:00 PT |
 | 2026-12-06 | dagen-h | The Morning Sweden Switched Sides of the Road (1967) | scheduled 2026-12-06 13:00 PT |
 | 2026-12-06 | wobbly-bridge | The Bridge That Wobbled Because People Walked On It (London, 2000) | NOT posted: 2 framing flaws left after 3 render rounds (news seller cut at right edge ~42-45.5 s; engineer overlapping walkers ~62-67 s). Source in stories/wobbly-bridge; fix and post by hand if wanted |
+| 2026-12-07 | hartford-roof | The Arena Roof That Fell on Empty Seats (Hartford, 1978) | NOT posted: crossed arms left after 3 render rounds (workers 7.5-14 s and 56-60 s, engineer 14.5-17.5 s; right arm drawn across the chest). Source in stories/hartford-roof |
+| 2026-12-07 | carrington-event | The Solar Storm That Set Telegraphs on Fire (1859) | NOT posted: crossed arm left after 3 render rounds (telegraph operator 0-7 s, right arm across the chest). Source in stories/carrington-event |
+| 2026-12-07 | abu-simbel | They Cut a Giant Temple Into Pieces and Moved It Uphill (Egypt, 1964-68) | NOT posted: crossed arms left after 3 render rounds (workers at 0-7 s, 18.5-20 s, 36-43 s; right arm across the chest). Source in stories/abu-simbel |
 
 ## Facts used (2026-12-02)
 - walkie-scorchie: 20 Fenchurch St ("Walkie Talkie"), concave south facade focused low summer sun onto Eastcheap, late Aug-Sep 2013; melted wing mirror/badge of a Jaguar, singed a shop doormat, reporter fried an egg; temporary screen, then permanent sun fins (2014); architect's Vdara hotel in Las Vegas had the same "death ray" at its pool in 2010.
@@ -46,6 +49,11 @@
 - dagen-h: 3 Sep 1967, Sweden switched from left- to right-hand traffic; neighbours drove on the right, >90% of Swedish cars were left-hand drive (overtaking head-ons); 1955 referendum 83% against, Riksdag decided 1963 anyway; four years of preparation, logo on milk cartons and underwear; ~350,000 signs changed, covered until the last night; traffic stopped at 04:50, changed sides, restarted 05:00; few minor accidents that day; >1,000 new buses with right-side doors, ~8,000 retrofitted; accidents and insurance claims dropped, then returned to normal by ~1969; Iceland switched 26 May 1968; song "Hall dig till hoger, Svensson" by The Telstars charted.
 - wobbly-bridge (not posted): London Millennium Bridge opened 10 Jun 2000, ~90,000 crossed on day one; lateral sway up to ~70 mm from synchronous lateral excitation (walkers falling into step with the sway); closed 12 Jun 2000; 37 viscous dampers (+ tuned mass dampers) fitted for ~5 million pounds; reopened 22 Feb 2002; nickname "Wobbly Bridge".
 
+## Facts used (2026-12-07)
+- hartford-roof: Hartford Civic Center, space-frame steel roof (~1,400 tons, ~108,000 sq ft) built on the ground and lifted into place (1973), designed with computer analysis; collapsed ~4:20 a.m. 18 Jan 1978 after ten days of bad weather and a snowstorm; ~6 hours after a UConn win over UMass watched by 4,746 fans; no one hurt; investigation: design errors, roof weight underestimated, progressive failure from installation; rebuilt with a stronger truss roof, reopened 1980 (Whalers played elsewhere meanwhile); now the XL Center.
+- carrington-event: 1 Sep 1859, Richard Carrington projecting the Sun onto a screen and drawing sunspots saw two patches of intense white light that faded within minutes; geomagnetic storm within ~18 hours; auroras as far south as the Caribbean; Rocky Mountain gold miners got up and made breakfast thinking it was dawn; telegraph operators shocked, sparks set paper alight; Boston-Portland operators disconnected batteries and worked on auroral current; NOAA Space Weather Prediction Center now forecasts storms.
+- abu-simbel: Great Temple carved for Ramses II (13th c. BCE) with four colossal seated statues; sunrise lights the inner sanctuary twice a year (~22 Feb / ~22 Oct); Aswan High Dam's Lake Nasser would drown it; UNESCO campaign, ~50 countries funded; 1963/64-1968 cut with saws into 1,000+ blocks (~20-30 t each), reassembled 64-65 m higher inside an artificial hill/concrete dome; reopened 22 Sep 1968; campaign led to the World Heritage Convention; engineers reproduced the solar alignment.
+
 ## Also avoid (too close to the reference examples)
 Broughton bridge soldiers (1831), Kentucky meat shower, 1904 Olympic marathon, Chicago River reversal,
 London Beer Flood (too close to the molasses flood).
@@ -69,3 +77,6 @@ London Beer Flood (too close to the molasses flood).
 - crash-at-crush: Wikipedia "Crash at Crush", smithsonianmag.com ("Train company crashed two trains..."), mentalfloss.com
 - dagen-h: Wikipedia "Dagen H", amusingplanet.com (2019, "Dagen H"), popsci.com
 - wobbly-bridge: Wikipedia "Millennium Bridge, London", ingenia.org.uk ("Stabilising the London Millennium Bridge")
+- hartford-roof: connecticuthistory.org ("Civic Center Roof Collapses"), ctpublic.org ("Almost a Tragedy", 2012)
+- carrington-event: history.com ("A Perfect Solar Superstorm"), sciencehistory.org ("That Time Demons Possessed the Telegraph"), research.noaa.gov
+- abu-simbel: nationalgeographic.com (2019), whc.unesco.org (story of Abu Simbel), britannica.com ("Abu Simbel")
