@@ -204,6 +204,9 @@ def person(ctx, x, gy, ht, coat='#41506b', hat=None, face='neutral', run=None, l
     else:
         l1 = (0.12, 0); l2 = (-0.12, 0); arm_a = (-0.15, 0.15)
     if arms is not None: arm_a = arms
+    # never cross the chest: the left arm may only swing outward/up on the left (<= 0.2),
+    # the right arm only outward/up on the right (>= -0.2). Raised arms: (-2.5, 2.5).
+    arm_a = (min(arm_a[0], 0.2), max(arm_a[1], -0.2))
     if legs_hidden < 1:
         for la, kn in (l1, l2):
             ex, ey = limb(0, hip, la, 1.45*hh, kn)
