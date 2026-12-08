@@ -23,6 +23,9 @@
 | 2026-12-07 | hartford-roof | The Arena Roof That Fell on Empty Seats (Hartford, 1978) | NOT posted: crossed arms left after 3 render rounds (workers 7.5-14 s and 56-60 s, engineer 14.5-17.5 s; right arm drawn across the chest). Source in stories/hartford-roof |
 | 2026-12-07 | carrington-event | The Solar Storm That Set Telegraphs on Fire (1859) | NOT posted: crossed arm left after 3 render rounds (telegraph operator 0-7 s, right arm across the chest). Source in stories/carrington-event |
 | 2026-12-07 | abu-simbel | They Cut a Giant Temple Into Pieces and Moved It Uphill (Egypt, 1964-68) | NOT posted: crossed arms left after 3 render rounds (workers at 0-7 s, 18.5-20 s, 36-43 s; right arm across the chest). Source in stories/abu-simbel |
+| 2026-12-08 | laufenburg-bridge | The Bridge That Missed by Half a Metre (Laufenburg, 2003) | scheduled 2026-12-08 09:00 PT |
+| 2026-12-08 | niagara-dry | The Day the Army Turned Off Niagara Falls (1969) | NOT posted: helper's 3rd render still had a floating camera next to a crowd member's head (34.5-39.5 s). Fixed in a 4th render that reviewed clean (videos/niagara-dry.mp4 on the media branch); not posted because of the 3-round limit. Post by hand if wanted |
+| 2026-12-08 | kiruna-church | Sweden Drove a Whole Church Across Town (Kiruna, 2025) | NOT posted: helper's 3rd render still had walkers' arms crossing their neighbours in the hook (0-4.5 s). Fixed in a 4th render that reviewed clean (videos/kiruna-church.mp4 on the media branch); not posted because of the 3-round limit. Post by hand if wanted |
 
 ## Facts used (2026-12-02)
 - walkie-scorchie: 20 Fenchurch St ("Walkie Talkie"), concave south facade focused low summer sun onto Eastcheap, late Aug-Sep 2013; melted wing mirror/badge of a Jaguar, singed a shop doormat, reporter fried an egg; temporary screen, then permanent sun fins (2014); architect's Vdara hotel in Las Vegas had the same "death ray" at its pool in 2010.
@@ -54,6 +57,11 @@
 - carrington-event: 1 Sep 1859, Richard Carrington projecting the Sun onto a screen and drawing sunspots saw two patches of intense white light that faded within minutes; geomagnetic storm within ~18 hours; auroras as far south as the Caribbean; Rocky Mountain gold miners got up and made breakfast thinking it was dawn; telegraph operators shocked, sparks set paper alight; Boston-Portland operators disconnected batteries and worked on auroral current; NOAA Space Weather Prediction Center now forecasts storms.
 - abu-simbel: Great Temple carved for Ramses II (13th c. BCE) with four colossal seated statues; sunrise lights the inner sanctuary twice a year (~22 Feb / ~22 Oct); Aswan High Dam's Lake Nasser would drown it; UNESCO campaign, ~50 countries funded; 1963/64-1968 cut with saws into 1,000+ blocks (~20-30 t each), reassembled 64-65 m higher inside an artificial hill/concrete dome; reopened 22 Sep 1968; campaign led to the World Heritage Convention; engineers reproduced the solar alignment.
 
+## Facts used (2026-12-08)
+- laufenburg-bridge: new Rhine bridge between Laufenburg (Germany) and Laufenburg (Switzerland), blunder made headlines in 2003 during construction; Germany measures heights from the North Sea, Switzerland from the Mediterranean, references 27 cm (270 mm) apart; engineers knew and corrected for it but with a sign error, doubling it to 54 cm; found when the two ends met in the middle; German side lowered; bridge opened Dec 2004; Europe now has a shared vertical reference (EVRS).
+- niagara-dry: from 9 June 1969 the US Army Corps of Engineers (Buffalo District) built a ~600 ft cofferdam with ~28,000 tons of rock (1,000+ truckloads) and diverted the river to the Horseshoe Falls; American Falls dry ~5 months; rockfalls (1931, 1954) had piled talus up to ~10 storeys, halving the falls' apparent height; ~100,000 visitors in the first week; study found the talus was likely holding the falls up, so it was left in place (IJC 1975), loose rock bolted, sensors installed; cofferdam removed 25 Nov 1969; visitors found coins on the dry bed.
+- kiruna-church: Kiruna Church (1912, red wooden Lutheran church, voted Sweden's most beautiful building) moved 19-20 Aug 2025; 672.4 t; 5 km route; remote-controlled trailers with 200+ wheels (Dutch firm Mammoet) under steel beams; roads widened 9 -> 24 m and levelled; planned 500 m/h, managed ~30 m in the first hour; thousands watched; arrived without complications, rotated 180 degrees so the altar faces west, near the new city centre; moved because LKAB's iron ore mine is weakening the ground under the old centre; town-centre relocation expected to finish ~2035.
+
 ## Also avoid (too close to the reference examples)
 Broughton bridge soldiers (1831), Kentucky meat shower, 1904 Olympic marathon, Chicago River reversal,
 London Beer Flood (too close to the molasses flood).
@@ -80,3 +88,6 @@ London Beer Flood (too close to the molasses flood).
 - hartford-roof: connecticuthistory.org ("Civic Center Roof Collapses"), ctpublic.org ("Almost a Tragedy", 2012)
 - carrington-event: history.com ("A Perfect Solar Superstorm"), sciencehistory.org ("That Time Demons Possessed the Telegraph"), research.noaa.gov
 - abu-simbel: nationalgeographic.com (2019), whc.unesco.org (story of Abu Simbel), britannica.com ("Abu Simbel")
+- laufenburg-bridge: en.wikipedia.org "Laufenburg, Germany", thelocal.com (2010, "The bridges of a meddlesome canton"), evrs.bkg.bund.de (height datum relations)
+- niagara-dry: history.com ("Niagara Falls dewatering 1969"), niagarafallsusa.com ("When and why the falls stopped flowing")
+- kiruna-church: lkab.com (press release 20 Aug 2025), irishtimes.com (19 Aug 2025), rnz.co.nz (21 Aug 2025, AFP)
