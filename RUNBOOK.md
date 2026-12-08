@@ -1,20 +1,20 @@
-# Daily run: 3 animated true-story Shorts → YouTube via Metricool
+# Daily run: 1 animated true-story Short → YouTube via Metricool
 
-Each run makes **3 new videos** and schedules them in Metricool (brand/blogId **8502844**, timezone America/Los_Angeles)
-for **9:00, 13:00 and 18:00 Pacific the same day**. Hard limit: about an hour per video.
+Each run makes **1 new video** (one story per day) and schedules it in Metricool (brand/blogId **8502844**, timezone America/Los_Angeles)
+for **13:00 Pacific the same day**. Hard limit: about an hour per video.
 
 ## 0. Setup (every run starts from a fresh machine)
 ```
 bash engine/setup.sh          # pip libs + Kokoro voice model from GitHub releases (~330 MB)
 ```
 
-## 1. Pick 3 stories
+## 1. Pick 1 story
 - Read `STORIES.md`. Never repeat a story listed there.
 - Each one: a surprising **true** story with a visual physical cause and effect, family-safe, English.
   Look up the facts (2-3 web searches) and keep the sources.
-- Vary eras and places between the 3.
+- Vary era and place from the last few days' stories.
 
-## 2. For each story: `stories/<slug>/`
+## 2. The story: `stories/<slug>/`
 Copy the structure of `stories/exploding-whale/` (the newest and cleanest example):
 - `lines.txt`: ~230 words, one beat per line, using this formula:
   1. hook  2. setting  3-6. escalation  7. snap  8-9. consequences  10. "Luckily ..."  11. "Unluckily ..."
@@ -51,8 +51,8 @@ Copy the structure of `stories/exploding-whale/` (the newest and cleanest exampl
 
 ## 3. Publish the files
 - Commit the new `stories/<slug>/` source files to `main` and push.
-- Put the 3 mp4s on the `media` branch so they have public links. Keep the branch small: make it an orphan commit
-  with only today's videos and force-push it:
+- Put the mp4 on the `media` branch so they have public links. Keep the branch small: make it an orphan commit
+  with only today's video and force-push it:
   ```
   git switch -f --orphan media-new && git rm -rfq --cached . ; mkdir -p videos && cp out/*.mp4 videos/
   git add -f videos/*.mp4 && git commit -m "Media for <date>" && git push -f origin media-new:media && git switch -f main && git branch -D media-new
@@ -65,8 +65,8 @@ Copy the structure of `stories/exploding-whale/` (the newest and cleanest exampl
 - `youtubeData: {"title": "<hooky title, under 70 chars> #shorts", "type":"short", "privacy":"public", "tags":[...],
   "category":"EDUCATION", "madeForKids": false, "isAiGeneratedContent": false}`
 - `text`: 1-2 sentence description + `#shorts #history #truestory` + one topical tag.
-- If a time slot today has already passed, use the next free slot.
+- If 13:00 today has already passed, use the next free hour.
 
 ## 5. Wrap up
-- Add the 3 stories to `STORIES.md` (date, slug, title, one-line fact list, sources) and push `main`.
-- Report: the 3 titles, scheduled times, Metricool planner links, anything that failed.
+- Add the story to `STORIES.md` (date, slug, title, one-line fact list, sources) and push `main`.
+- Report: the title, scheduled time, Metricool planner link, anything that failed.
