@@ -26,6 +26,7 @@
 | 2026-12-08 | laufenburg-bridge | The Bridge That Missed by Half a Metre (Laufenburg, 2003) | scheduled 2026-12-08 09:00 PT |
 | 2026-12-08 | niagara-dry | The Day the Army Turned Off Niagara Falls (1969) | NOT posted: helper's 3rd render still had a floating camera next to a crowd member's head (34.5-39.5 s). Fixed in a 4th render that reviewed clean (videos/niagara-dry.mp4 on the media branch); not posted because of the 3-round limit. Post by hand if wanted |
 | 2026-12-08 | kiruna-church | Sweden Drove a Whole Church Across Town (Kiruna, 2025) | NOT posted: helper's 3rd render still had walkers' arms crossing their neighbours in the hook (0-4.5 s). Fixed in a 4th render that reviewed clean (videos/kiruna-church.mp4 on the media branch); not posted because of the 3-round limit. Post by hand if wanted |
+| 2026-12-09 | tunguska | The Explosion That Flattened 80 Million Trees (Tunguska, 1908) | scheduled 2026-12-09 13:00 PT |
 
 ## Facts used (2026-12-02)
 - walkie-scorchie: 20 Fenchurch St ("Walkie Talkie"), concave south facade focused low summer sun onto Eastcheap, late Aug-Sep 2013; melted wing mirror/badge of a Jaguar, singed a shop doormat, reporter fried an egg; temporary screen, then permanent sun fins (2014); architect's Vdara hotel in Las Vegas had the same "death ray" at its pool in 2010.
@@ -62,6 +63,9 @@
 - niagara-dry: from 9 June 1969 the US Army Corps of Engineers (Buffalo District) built a ~600 ft cofferdam with ~28,000 tons of rock (1,000+ truckloads) and diverted the river to the Horseshoe Falls; American Falls dry ~5 months; rockfalls (1931, 1954) had piled talus up to ~10 storeys, halving the falls' apparent height; ~100,000 visitors in the first week; study found the talus was likely holding the falls up, so it was left in place (IJC 1975), loose rock bolted, sensors installed; cofferdam removed 25 Nov 1969; visitors found coins on the dry bed.
 - kiruna-church: Kiruna Church (1912, red wooden Lutheran church, voted Sweden's most beautiful building) moved 19-20 Aug 2025; 672.4 t; 5 km route; remote-controlled trailers with 200+ wheels (Dutch firm Mammoet) under steel beams; roads widened 9 -> 24 m and levelled; planned 500 m/h, managed ~30 m in the first hour; thousands watched; arrived without complications, rotated 180 degrees so the altar faces west, near the new city centre; moved because LKAB's iron ore mine is weakening the ground under the old centre; town-centre relocation expected to finish ~2035.
 
+## Facts used (2026-12-09)
+- tunguska: morning of 30 Jun 1908 (~7:40), near the Podkamennaya Tunguska River, Siberia; remote, sparsely populated (Evenki herders, Russian settlers); a stony asteroid or comet, perhaps 50-100 m across, burst ~5-10 km up (airburst, no impact crater); ~2,000 sq km of forest flattened, ~80 million trees, felled radially away from the centre; farmer Sergei Semenov ~40 miles (~64 km) away at breakfast was thrown from his chair and felt "as if my shirt had caught fire"; night skies glowed over Asia and Europe for several days; a few deaths are thought possible (History.com: fewer than five) so the 'Luckily' line says only that almost nobody lived there; Leonid Kulik's expedition reached the site in 1927 (19 years later), expected a giant meteorite crater, found none; trees at the centre still standing upright, branches blown off; today asteroids are tracked, NASA's DART (2022) changed the orbit of the moonlet Dimorphos.
+
 ## Also avoid (too close to the reference examples)
 Broughton bridge soldiers (1831), Kentucky meat shower, 1904 Olympic marathon, Chicago River reversal,
 London Beer Flood (too close to the molasses flood).
@@ -91,3 +95,4 @@ London Beer Flood (too close to the molasses flood).
 - laufenburg-bridge: en.wikipedia.org "Laufenburg, Germany", thelocal.com (2010, "The bridges of a meddlesome canton"), evrs.bkg.bund.de (height datum relations)
 - niagara-dry: history.com ("Niagara Falls dewatering 1969"), niagarafallsusa.com ("When and why the falls stopped flowing")
 - kiruna-church: lkab.com (press release 20 Aug 2025), irishtimes.com (19 Aug 2025), rnz.co.nz (21 Aug 2025, AFP)
+- tunguska: britannica.com ("Tunguska event"), aps.org (APS News, June 2018, "June 30, 1908: The Tunguska Event"), history.com ("Tunguska event cause asteroid")
