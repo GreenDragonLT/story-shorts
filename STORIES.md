@@ -28,6 +28,7 @@
 | 2026-12-08 | kiruna-church | Sweden Drove a Whole Church Across Town (Kiruna, 2025) | NOT posted: helper's 3rd render still had walkers' arms crossing their neighbours in the hook (0-4.5 s). Fixed in a 4th render that reviewed clean (videos/kiruna-church.mp4 on the media branch); not posted because of the 3-round limit. Post by hand if wanted |
 | 2026-12-09 | tunguska | The Explosion That Flattened 80 Million Trees (Tunguska, 1908) | scheduled 2026-12-09 13:00 PT |
 | 2026-12-10 | sailing-stones | The Rocks That Move By Themselves (Death Valley, 2013) | scheduled 2026-12-10 13:00 PT |
+| 2026-12-11 | ever-given | The Ship That Blocked the Suez Canal (Egypt, 2021) | scheduled 2026-12-11 13:00 PT (YouTube title "One Ship Blocked the Suez Canal for 6 Days #shorts") |
 
 ## Facts used (2026-12-02)
 - walkie-scorchie: 20 Fenchurch St ("Walkie Talkie"), concave south facade focused low summer sun onto Eastcheap, late Aug-Sep 2013; melted wing mirror/badge of a Jaguar, singed a shop doormat, reporter fried an egg; temporary screen, then permanent sun fins (2014); architect's Vdara hotel in Las Vegas had the same "death ray" at its pool in 2010.
@@ -70,6 +71,9 @@
 ## Facts used (2026-12-10)
 - sailing-stones: Racetrack Playa, Death Valley National Park; rocks up to ~320 kg (700 lb) per NPS leave trails up to hundreds of metres; first documented 1915 (prospector), studied since the 1940s, nobody saw them move for ~60 years; theories: hurricane-force winds, dust devils, slick algal films, thick ice; 1953 a pilot used propeller wash, stones rolled rather than slid (NPR); Richard Norris (Scripps) and cousin James Norris, with Ralph Lorenz, set up in winter 2011 with GPS-tracked rocks brought in from outside (NPS would not allow native rocks) plus time-lapse cameras; Lorenz expected "the most boring experiment ever"; they expected to wait 5-10 years, it happened ~2 years in; pond <7 cm (3 in) deep froze, ice <5 mm thick broke into large panels; light winds ~3-5 m/s pushed the ice, which shoved the rocks at 2-6 m/min; big event 20 Dec 2013 (NPS quote says 21 Dec), 60+ rocks; Jim Norris: tourists may have seen it without realizing; rock-less trails made by ice panels were previously blamed on tourists stealing rocks; NPS: do not move or remove rocks, no driving on the playa. Published PLOS ONE, 27 Aug 2014.
 
+## Facts used (2026-12-11)
+- ever-given: 23 Mar 2021 (~07:40 local), Ever Given (Evergreen), 400 m / ~1,312 ft, ~200,000-224,000 t, ~20,000 TEU; strong winds and poor visibility from a sandstorm (owners blamed high winds; official cause "technical or human errors" possible); bow jammed in the eastern bank, stern against the western bank, in the single-lane southern section; canal carries ~12% of global seaborne trade; 360-369+ ships queued; ~$9-9.6bn of trade held up per day; a small excavator dug at the bow (internet meme); dredgers removed ~27,000 t of sand; full-moon high tide gave extra water; 14 tugs (incl. Baraka 1, Dutch and Italian tugs) freed it 29 Mar 2021 ~15:05 after six days; held in Egypt over compensation until 7 Jul 2021; no injuries reported in the main accounts; Egypt extended the two-way (second-lane) section by 10 km near the southern end (trial run Dec 2024, 72 -> 82 km); Ever Forward (Evergreen) ran aground in Chesapeake Bay 13 Mar 2022, freed 17 Apr 2022 (~35 days).
+
 ## Also avoid (too close to the reference examples)
 Broughton bridge soldiers (1831), Kentucky meat shower, 1904 Olympic marathon, Chicago River reversal,
 London Beer Flood (too close to the molasses flood).
@@ -101,3 +105,4 @@ London Beer Flood (too close to the molasses flood).
 - kiruna-church: lkab.com (press release 20 Aug 2025), irishtimes.com (19 Aug 2025), rnz.co.nz (21 Aug 2025, AFP)
 - tunguska: britannica.com ("Tunguska event"), aps.org (APS News, June 2018, "June 30, 1908: The Tunguska Event"), history.com ("Tunguska event cause asteroid")
 - sailing-stones: nps.gov (deva news release "Mystery Solved", Aug 2014; "The Racetrack" visitor page), npr.org (28 Aug 2014, "An Icy Solution..."), Wikipedia "Sailing stones"
+- ever-given: nbcnews.com ("Inside Ever Given's Suez Canal rescue"), smithsonianmag.com (Mar 2021), Wikipedia "2021 Suez Canal obstruction", english.alarabiya.net (28 Dec 2024, new channel extension), npr.org (17 Apr 2022, Ever Forward freed)
