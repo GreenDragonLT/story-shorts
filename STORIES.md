@@ -30,6 +30,7 @@
 | 2026-12-10 | sailing-stones | The Rocks That Move By Themselves (Death Valley, 2013) | scheduled 2026-12-10 13:00 PT |
 | 2026-12-11 | ever-given | The Ship That Blocked the Suez Canal (Egypt, 2021) | scheduled 2026-12-11 13:00 PT (YouTube title "One Ship Blocked the Suez Canal for 6 Days #shorts") |
 | 2026-12-12 | montparnasse | The Train That Crashed Through a Station Wall (Paris, 1895) | scheduled 2026-12-12 13:00 PT (YouTube title "This Train Crashed Out Through a Station Wall #shorts") |
+| 2026-12-13 | skylab | The Space Station That Got a Littering Ticket (Skylab, 1979) | scheduled 2026-12-13 13:00 PT (YouTube title "A Town Fined NASA for Littering a Space Station #shorts") |
 
 ## Facts used (2026-12-02)
 - walkie-scorchie: 20 Fenchurch St ("Walkie Talkie"), concave south facade focused low summer sun onto Eastcheap, late Aug-Sep 2013; melted wing mirror/badge of a Jaguar, singed a shop doormat, reporter fried an egg; temporary screen, then permanent sun fins (2014); architect's Vdara hotel in Las Vegas had the same "death ray" at its pool in 2010.
@@ -78,6 +79,9 @@
 ## Facts used (2026-12-12)
 - montparnasse: 22 Oct 1895 (~16:00), Granville-Paris express (Chemins de fer de l'Ouest, loco No. 721, 2-4-0), 131 passengers; running several minutes late, driver came in too fast to make up time (sources give 40-60 km/h); Westinghouse air brake faulty or ineffective; guard busy with paperwork, did not apply the handbrake; overran the buffer stop, crossed the ~30 m concourse, broke through a 60 cm wall, fell ~10 m and stood on its nose in the Place de Rennes; carriages stayed in the station; one death, Marie-Augustine Aguillard, minding a newspaper stand below, killed by falling masonry (named only on Wikipedia; the script does not name her); 5 injured (4 in some sources); driver fined 50 francs (plus a 2-month sentence), guard 25 francs, later suspended; 14 horses failed to move the engine, a 250-tonne winch lowered it and lifted the tender back; locomotive little damaged; the Levy & Sons photo is on the cover of John Taylor's "An Introduction to Error Analysis" (1997).
 
+## Facts used (2026-12-13)
+- skylab: America's first space station, ~169,000 lb (~77 t); final crew left 8 Feb 1974 and raised its orbit hoping a Space Shuttle could revisit/reboost it; shuttle delays; higher-than-predicted solar activity (one of the most active cycles in a century) expanded the upper atmosphere and increased drag; shuttle reboost mission cancelled (announced 19 Dec 1978); 11 Jul 1979 controllers put it into a slow tumble at ~93 miles to aim the debris east of southern Africa over the Indian Ocean; it broke up lower than expected (~10 miles), shifting the footprint east over Western Australia (debris footprint ~2,450 miles); debris near Esperance and Balladonia; no one hurt; San Francisco Examiner $10,000 prize for the first piece delivered within 72 h won by 17-year-old Stan Thornton of Esperance (not named in the script); Shire of Esperance issued NASA a mock $400 littering ticket; never paid by NASA; 2009 California radio DJ Scott Barley (not named) raised the $400 from listeners and paid it; Mir was deorbited in a controlled way into the South Pacific in March 2001.
+
 ## Also avoid (too close to the reference examples)
 Broughton bridge soldiers (1831), Kentucky meat shower, 1904 Olympic marathon, Chicago River reversal,
 London Beer Flood (too close to the molasses flood).
@@ -111,3 +115,4 @@ London Beer Flood (too close to the molasses flood).
 - sailing-stones: nps.gov (deva news release "Mystery Solved", Aug 2014; "The Racetrack" visitor page), npr.org (28 Aug 2014, "An Icy Solution..."), Wikipedia "Sailing stones"
 - ever-given: nbcnews.com ("Inside Ever Given's Suez Canal rescue"), smithsonianmag.com (Mar 2021), Wikipedia "2021 Suez Canal obstruction", english.alarabiya.net (28 Dec 2024, new channel extension), npr.org (17 Apr 2022, Ever Forward freed)
 - montparnasse: en.wikipedia.org "Montparnasse derailment", messynessychic.com ("The Great Paris Train Wreck"), parissecret.com ("...when a train emerged from the front of the Gare Montparnasse", 2021)
+- skylab: nasa.gov ("45 Years Ago: Skylab Reenters Earth's Atmosphere", 2024), history.com ("The Day Skylab Crashed to Earth"), mentalfloss.com ("NASA's unpaid $400 littering ticket")
