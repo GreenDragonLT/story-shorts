@@ -31,6 +31,7 @@
 | 2026-12-11 | ever-given | The Ship That Blocked the Suez Canal (Egypt, 2021) | scheduled 2026-12-11 13:00 PT (YouTube title "One Ship Blocked the Suez Canal for 6 Days #shorts") |
 | 2026-12-12 | montparnasse | The Train That Crashed Through a Station Wall (Paris, 1895) | scheduled 2026-12-12 13:00 PT (YouTube title "This Train Crashed Out Through a Station Wall #shorts") |
 | 2026-12-13 | skylab | The Space Station That Got a Littering Ticket (Skylab, 1979) | scheduled 2026-12-13 13:00 PT (YouTube title "A Town Fined NASA for Littering a Space Station #shorts") |
+| 2026-12-14 | arabia-steamboat | The Steamboat Found Under a Cornfield (Missouri River, 1856) | scheduled 2026-12-14 13:00 PT (YouTube title "They Dug a Steamboat Out of a Cornfield #shorts") |
 
 ## Facts used (2026-12-02)
 - walkie-scorchie: 20 Fenchurch St ("Walkie Talkie"), concave south facade focused low summer sun onto Eastcheap, late Aug-Sep 2013; melted wing mirror/badge of a Jaguar, singed a shop doormat, reporter fried an egg; temporary screen, then permanent sun fins (2014); architect's Vdara hotel in Las Vegas had the same "death ray" at its pool in 2010.
@@ -82,6 +83,9 @@
 ## Facts used (2026-12-13)
 - skylab: America's first space station, ~169,000 lb (~77 t); final crew left 8 Feb 1974 and raised its orbit hoping a Space Shuttle could revisit/reboost it; shuttle delays; higher-than-predicted solar activity (one of the most active cycles in a century) expanded the upper atmosphere and increased drag; shuttle reboost mission cancelled (announced 19 Dec 1978); 11 Jul 1979 controllers put it into a slow tumble at ~93 miles to aim the debris east of southern Africa over the Indian Ocean; it broke up lower than expected (~10 miles), shifting the footprint east over Western Australia (debris footprint ~2,450 miles); debris near Esperance and Balladonia; no one hurt; San Francisco Examiner $10,000 prize for the first piece delivered within 72 h won by 17-year-old Stan Thornton of Esperance (not named in the script); Shire of Esperance issued NASA a mock $400 littering ticket; never paid by NASA; 2009 California radio DJ Scott Barley (not named) raised the $400 from listeners and paid it; Mir was deorbited in a controlled way into the South Pacific in March 2001.
 
+## Facts used (2026-12-14)
+- arabia-steamboat: side-wheel steamboat Arabia sank 5 Sep 1856 at Quindaro Bend near Parkville, Missouri, after hitting a submerged sycamore snag; sank within minutes (Smithsonian: under ten minutes) into the mud; by next morning only the smokestacks and pilot house showed, gone within days; ~130 passengers and the crew all survived; only casualty a mule tied to sawmill equipment below deck; cargo for frontier towns (Atlas Obscura: 200-220+ tons) incl. boots/shoes, Wedgwood china, tools/axes, trade beads, jars of pickles; river shifted ~0.5 mile east, wreck ended up under a field in what is now Kansas City, Kansas; Hawley family (Bob, sons David and Greg, with Jerry Mackey and Dave Luttrell) located it with a magnetometer in 1987 (script says "metal detector"), ~45 ft down; dig from 13 Nov 1988 to Feb 1989 with 20 irrigation pumps in wells; jars of pickles still edible (Wikipedia; script says only "still edible", no tasting claimed); Arabia Steamboat Museum, Kansas City, Missouri, opened 13 Nov 1991, still preserving cargo.
+
 ## Also avoid (too close to the reference examples)
 Broughton bridge soldiers (1831), Kentucky meat shower, 1904 Olympic marathon, Chicago River reversal,
 London Beer Flood (too close to the molasses flood).
@@ -116,3 +120,4 @@ London Beer Flood (too close to the molasses flood).
 - ever-given: nbcnews.com ("Inside Ever Given's Suez Canal rescue"), smithsonianmag.com (Mar 2021), Wikipedia "2021 Suez Canal obstruction", english.alarabiya.net (28 Dec 2024, new channel extension), npr.org (17 Apr 2022, Ever Forward freed)
 - montparnasse: en.wikipedia.org "Montparnasse derailment", messynessychic.com ("The Great Paris Train Wreck"), parissecret.com ("...when a train emerged from the front of the Gare Montparnasse", 2021)
 - skylab: nasa.gov ("45 Years Ago: Skylab Reenters Earth's Atmosphere", 2024), history.com ("The Day Skylab Crashed to Earth"), mentalfloss.com ("NASA's unpaid $400 littering ticket")
+- arabia-steamboat: en.wikipedia.org "Arabia (steamboat)", smithsonianmag.com ("Pay Dirt", Dec 2006), atlasobscura.com ("How a Champagne-Laden Steamship Ended Up in a Kansas Cornfield", 2016)
