@@ -246,8 +246,9 @@ def person(ctx, x, gy, ht, coat='#41506b', hat=None, face='neutral', run=None, l
             ctx.arc(lx+s*ex, ey, r, 0, 2*math.pi); ctx.fill()
     ctx.set_line_width(hh*0.045)
     if face in ('scared', 'shock'):
-        ctx.move_to(lx-ex-hh*0.08, ey-hh*0.17); ctx.line_to(lx-ex+hh*0.06, ey-hh*0.12)
-        ctx.move_to(lx+ex+hh*0.08, ey-hh*0.17); ctx.line_to(lx+ex-hh*0.06, ey-hh*0.12); ctx.stroke()
+        # worried brows: inner ends up (inner ends down reads as angry)
+        ctx.move_to(lx-ex-hh*0.08, ey-hh*0.13); ctx.line_to(lx-ex+hh*0.06, ey-hh*0.19)
+        ctx.move_to(lx+ex+hh*0.08, ey-hh*0.13); ctx.line_to(lx+ex-hh*0.06, ey-hh*0.19); ctx.stroke()
         ctx.save(); ctx.translate(lx, hh*0.22); ctx.scale(1, 1.3); ctx.arc(0, 0, hh*0.08, 0, 2*math.pi); ctx.restore()
         ctx.set_source_rgb(*hexc('#5a1f2a')); ctx.fill_preserve(); ctx.set_source_rgb(*PLUM); ctx.stroke()
     elif face == 'smile':
