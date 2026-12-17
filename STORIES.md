@@ -95,6 +95,9 @@
 ## Facts used (2026-12-16)
 - beaver-drop: August 1948, Idaho Fish and Game (Wikipedia: first flight 14 Aug); postwar settlement around McCall / Payette Lake brought complaints about felled trees and clogged irrigation; pack animals earlier used, beavers overheated and horses became "spooky and quarrelsome"; Elmo Heter used surplus WWII parachutes and a hinged two-beaver box that sprang open on landing; dummy weights first, then an old male beaver, Geronimo, dropped "again and again" until he crawled back into the box himself; twin-engine Beechcraft, eight crates a flight; 76 dropped into the Chamberlain Basin, 75 survived, one got out of its box in the air and fell (accounts differ on how, so the script only says it got out); 1949 check found dams, homes and breeding; descendants still there, in one of the largest protected roadless forests in the lower 48; Geronimo went on the first flight with three young females. Not in the script: cost and drop altitude (sources differ), film "Fur for the Future" found again in 2015.
 
+## Facts used (2026-12-17)
+- bath-toy-spill: 10 Jan 1992, container ship Hong Kong to Tacoma, storm in the North Pacific, 12 containers overboard (JHU), one burst with 28,800 bath toys in sets of four (duck, beaver, turtle, frog); packaging broke down in a day or two; sealed plastic floated; first landfalls around Sitka, Alaska about ten months later; Curtis Ebbesmeyer tracked beachcomber reports; one gyre lap about 3 years; model correctly predicted the Washington State arrival (CSM); some trapped in Arctic ice and expected in the Atlantic; 2007 Devon duck turned out not to be one of them. Sources disagree on the count (25,000 to 29,000).
+
 ## Also avoid (too close to the reference examples)
 Broughton bridge soldiers (1831), Kentucky meat shower, 1904 Olympic marathon, Chicago River reversal,
 London Beer Flood (too close to the molasses flood).
